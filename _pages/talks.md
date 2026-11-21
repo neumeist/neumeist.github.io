@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 Presentations given by members of my group:
-
+* Norbert Neumeister, **Searches for new physics at the LHC**, 10th International Conference on High Energy, Particles and Nuclear Physics in the LHC Era (HEPNP 2027), Valparaíso, Chile, 18-12 January, 2027.
 * Dmitry Kondratyev, **USCMS Analysis Facilities**, HEPiX Fall 2026 Workshop, University of Nebraska - Lincoln, NE, 19-23 October, 2026.
 * Ram Krishna Sharma, **Higgs boson decay to a pair of muons with Run2 and Run3 data**, DPF 2026: Biennial Meeting of the APS Division of Particles and Fields, Fermilab, Batavia, IL, 20-24 July 2026.
 * Norbert Neumeister, **Purdue Analysis Facility: An Interactive Platform for HL-LHC Era Data Analysis**, 28th Conference on Computing in High Energy and Nuclear Physics (CHEP 2026), Bangkok, Thailand, 25-29 May, 2026.
