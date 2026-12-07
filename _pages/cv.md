@@ -75,7 +75,7 @@ Professional Service
 * Principal investigator of the US CMS Tier-2 analysis center at Purdue (2005 – present)
 * Purdue Institutional Representative to the CMS Collaboration Board (2013 – present)
 * Member of the CMS Thesis Award Committee (2018 – present)
-* Member of the CMS Authorship Committee (2025 - 2027)
+* Member of the CMS Authorship Committee (2025 - present)
 * LPC Management Board (2019 – 2020)
 * Co-convener of the LPC Run2 Discussion group on Leptons and Trigger (2017 – 2020)
 * Co-convener of the CMS Muon Physics Object group (2007): ~80 people
@@ -104,6 +104,7 @@ releases.
 * Reviewer of U.S. National Science Foundation proposals
 * Reviewer of U.S. Department of Energy proposals
 * Reviewer for the Portuguese Funding agency (FCT)
+* Reviewer for the Deutsche Forschungsgemeinschaft (DFG)
 * Chair of the session on New Phenomena Physics at conference Moriond/QCD 2018
 * Chair of the session on LHC Physics at the conference Physics in Collision 2023
 
@@ -134,7 +135,7 @@ Department:
 College:
 * Purdue College of Science faculty council (2021 – 2024)
 * Undergraduate Education Policy and Curriculum (2023 - 2024, 2024 - 2026)
-* College of Science Promotions Committee (2017 – 2019)
+* College of Science Promotions Committee (2017 – 2019, 2022 - 2027)
 
 University:
 * Purdue University faculty senate (2015 – 2018)
