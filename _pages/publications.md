@@ -7,7 +7,7 @@ author_profile: true
 The complete list of my publications can be found at [INSPIRE HEP](http://inspirehep.net/search?ln=en&p=find+author+neumeister%2C+n&of=hb&action search=Search). You can also find my articles on my <a href="https://scholar.google.com/citations?user=htgqRewAAAAJ&hl=en">Google Scholar</a> profile.
 Here is a list of selected papers that best represent my own work and where my group played a major role:
 
-* V. Chekhovsky, et al. [CMS Collaboration], **Search for resonant new phenomena in high-mass dilepton final states at &radic;s = 13.6 TeV and combination with 13 TeV results**, Journal of High Energy Physics (2026).
+* V. Chekhovsky, et al. [CMS Collaboration], **Search for resonant new phenomena in high-mass dilepton final states at &radic;s = 13.6 TeV and combination with 13 TeV results**, Journal of High Energy Physics (2026), arXiv:2612.24851v1.
   
 * V. Chekhovsky, et al. [CMS Collaboration], **Search for nonresonant new physics signals in high-mass dilepton events produced in association with b-tagged jets in proton-proton collisions at &radic;s = 13 TeV**,
 J. High Energ. Phys. **02** (2026) 141.
