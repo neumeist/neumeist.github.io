@@ -18,7 +18,7 @@ author_profile: true
   [Syllabus](/files/Syllabus_220.pdf)  
 
 - PHYS 272: **Electricity and Magnetism**  
-  Fall 2005  
+  Fall 2005, Spring 2027
   [Course details](http://physics.purdue.edu/academic-programs/courses/course_detail.php?c=phys272)  
 
 - PHYS 272H: **Electricity and Magnetism for Physics Honors students**  
@@ -41,7 +41,7 @@ author_profile: true
   [Syllabus](/files/Syllabus_461.pdf)  
 
 - PHYS 564: **Introduction to Elementary Particle Physics I**  
-  Fall 2014, Fall 2015, Fall 2016, Fall 2023, Fall 2024, Fall 2025  
+  Fall 2014, Fall 2015, Fall 2016, Fall 2023, Fall 2024, Fall 2025, Fall 2026  
   [Course details](http://physics.purdue.edu/academic-programs/courses/course_detail.php?c=phys564)  
   [Syllabus](/files/Syllabus_564.pdf)  
 
